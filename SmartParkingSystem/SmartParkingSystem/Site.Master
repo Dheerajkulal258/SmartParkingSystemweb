@@ -1,0 +1,26 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="SmartParkingSystem.Site" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Smart Parking System</title>
+</head>
+<body>
+
+<form runat="server">
+
+    <div style="background-color:darkblue;color:white;padding:15px;">
+        <h2>Smart Parking Management System</h2>
+    </div>
+
+    <div style="margin:20px;">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </div>
+
+    <div style="background:black;color:white;padding:10px;text-align:center;">
+         Smart Parking
+    </div>
+
+</form>
+</body>
+</html>
